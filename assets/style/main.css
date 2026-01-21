@@ -1,0 +1,134 @@
+
+
+        <HERO SECTION>
+         .hero-image{
+         background-image: url("https://media.istockphoto.com/id/1312706504/photo/modern-hospital-building.jpg")
+         background-size:cover;
+         background-position:center;
+         }
+
+
+        body{
+        background-color: brown;
+        font-family:Arial,sans-serif;
+        margin:0;
+        padding:0;
+        color: beige;
+        }
+    iframe{
+    width:100%;
+    border-radius:80px;
+    align-content:center;
+        }
+         iframe:hover{
+         padding:20px;
+         border-radius:30px;
+         }
+          .youtube{
+         border-radius:30px;
+         width:80%;
+         height:26px;
+         padding:35px;
+         display: flex;
+         }
+
+         ul{
+         font-weight: bold;
+         color: black;
+         background-color: white;
+         padding:30px;
+         border-radius:50px;
+         text-align:center;
+         }
+           h1,h2,h3
+          {
+        background-color: brown;
+        color: white;
+        text-align: center;
+        font-size: 40px;
+        border-radius: 20px;}
+
+         p{
+         background-color: beige;
+         border-radius: 20px;
+         color: brown;
+         padding: 30px;
+        }
+
+ section{
+        background-color: beige;
+        padding: 30px;
+        margin-bottom: 10px;
+        border-radius: 20px;
+        }
+
+
+         main{
+         background-color: brown;
+         color: black;
+         padding: 30px;
+         border-radius: 10px;
+         margin: 20px auto;
+         max-width: 1000px;
+        }
+        .navbar{
+      background-color: maroon;
+      padding: 15px 30px;}
+
+
+       .nav-menu{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 57px;
+       }
+        .nav-link{
+        color: beige;
+        text-decoration: none;
+        font-size: 30px;
+        }
+        .nav-link:hover{
+        background-color: white;
+        color: black;
+        padding: 20px 10px;
+        border-radius: 20px;
+        }
+        .signup-btn{
+        background-color: brown;
+        color: gold;
+        padding: 10px 30px;
+        border-radius: 10px;
+        cursor: pointer;
+        }
+        .signup-btn:hover{
+        background-color: brown;
+        color: white;
+        text-decoration: none;
+        font-size: 30px;
+        }
+         h1{
+        background-color: brown;
+        color: white;
+        text-align: center;
+        font-size: 40px;
+        border-radius: 40px;
+        text-decoration: underline;
+    }
+
+        .hero-text{
+        text-align: center;
+        font-family: Arial, sens-serif;
+        color: white;
+        font-size: 50px;
+        font-weight: bold;
+        position: relative;
+        top: 50%;
+        }
+        about.html body{
+        background-color: brown;
+        font-family:Arial,sans-serif;
+        margin:0;
+        padding:0;
+
+        }
